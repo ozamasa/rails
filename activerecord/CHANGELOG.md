@@ -1,3 +1,8 @@
+*   Discard deferred association touches when their transaction is rolled back,
+    so they cannot overwrite timestamps on a later save.
+
+    *Masaki Ozawa*
+
 *   Quote the role name in `PostgreSQLAdapter#session_auth=`.
 
     The argument was interpolated into `SET SESSION AUTHORIZATION` without
