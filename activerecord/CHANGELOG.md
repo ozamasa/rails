@@ -1,3 +1,8 @@
+*   Discard deferred association touches when their transaction is rolled back,
+    so they cannot overwrite timestamps on a later save.
+
+    *Masaki Ozawa*
+
 *   Add `config.active_record.limits_per_record_by_default` to apply a `limit`
     or an `offset` in an association's scope to each record's own associated
     records.
